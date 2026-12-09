@@ -2,7 +2,7 @@
 
 A small, battery-powered monitor for pellet heating systems. It measures the fill level of the pellet hopper with an ultrasonic sensor, watches the burner's alarm output, and sends **email notifications** over Wi‑Fi when something needs your attention — all while running for a long time on a single 18650 cell.
 
-![PCB]([https://github.com/sa7bnb/Pellets/blob/main/Pellets.png)
+![PCB](https://raw.githubusercontent.com/sa7bnb/Pellets/main/Pellets.png)
 
 ## What it does
 
